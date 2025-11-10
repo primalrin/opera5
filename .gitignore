@@ -1,0 +1,20 @@
+# Build
+/build/
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.suo
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Generated binaries
+/bin/
+/out/
+
+# Misc
+*.log
